@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>SIARSA</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Venta e Instalación | SIARSA</title>
+  <meta content="Venta e instalación de soluciones HVAC, refrigeración, extractores y sistemas industriales con SIARSA." name="description">
+  <meta content="SIARSA, venta, instalación, HVAC, refrigeración" name="keywords">
 
   <link href="img/logo-siarsa.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -27,6 +27,62 @@
 
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root { --venta-ink: #10283f; --venta-muted: #667789; --venta-accent: #0d9b8a; --venta-accent-dark: #08796f; }
+    .breadcrumbs { position: relative; min-height: 390px; padding: 7rem 0 5rem; background-position: center; background-size: cover; }
+    .breadcrumbs::before { background: linear-gradient(115deg, rgba(8,25,41,.94), rgba(8,25,41,.58)); }
+    .breadcrumbs .container { z-index: 1; align-items: flex-start !important; }
+    .breadcrumbs h2 { max-width: 760px; margin: 0; color: #fff; font-size: clamp(2.6rem, 5vw, 4.8rem); line-height: 1.02; letter-spacing: -.05em; }
+    .breadcrumbs h2::before { content: "SERVICIOS SIARSA"; display: block; margin-bottom: 1rem; color: #85ede2; font-size: .75rem; letter-spacing: .16em; }
+    #services { padding: 6rem 0 6.5rem; background: #f7fafb; }
+    #services .container { max-width: 1180px; }
+    #services .row { --bs-gutter-x: 1.25rem; --bs-gutter-y: 1.25rem; }
+    #services .service-item { height: 100%; padding: 1.65rem; border: 1px solid rgba(16,40,63,.07); border-radius: 22px; background: #fff; box-shadow: 0 12px 34px rgba(16,40,63,.07); transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease, border-color .45s ease; }
+    #services .service-item::after { content: ""; position: absolute; right: 0; bottom: 0; width: 100px; height: 100px; border-radius: 100% 0 22px 0; background: rgba(13,155,138,.06); transition: transform .45s ease; }
+    #services .service-item:hover { border-color: rgba(13,155,138,.35); box-shadow: 0 24px 48px rgba(16,40,63,.14); transform: translateY(-8px); }
+    #services .service-item:hover::after { transform: scale(1.6); }
+    #services .service-item .icon { display: grid; width: 58px; height: 58px; margin-bottom: 1.35rem; place-items: center; border-radius: 17px; background: #edf8f6; color: var(--venta-accent); transition: transform .4s ease, background .4s ease, color .4s ease; }
+    #services .service-item:hover .icon { background: var(--venta-accent); color: #fff; transform: rotate(-7deg) scale(1.08); }
+    #services .service-item .icon i { font-size: 1.7rem; }
+    #services .service-item h3 { position: relative; z-index: 1; margin: 0 0 .9rem; color: var(--venta-ink); font-size: 1.18rem; line-height: 1.35; }
+    #services .service-item p { position: relative; z-index: 1; margin: 0 0 .8rem; color: var(--venta-muted); font-size: .92rem; line-height: 1.7; }
+    #services .col-12 { margin-top: 1.5rem; }
+    #services .col-12 > a { display: inline-flex; align-items: center; gap: .75rem; border: 0; border-radius: 12px; background: var(--venta-accent); color: #fff; font-weight: 800; box-shadow: 0 12px 25px rgba(13,155,138,.22); transition: transform .3s ease, background .3s ease, box-shadow .3s ease; }
+    #services .col-12 > a::after { content: "↗"; font-size: 1.1rem; transition: transform .3s ease; }
+    #services .col-12 > a:hover { background: var(--venta-accent-dark); color: #fff; transform: translateY(-3px); box-shadow: 0 18px 34px rgba(13,155,138,.3); }
+    #services .col-12 > a:hover::after { transform: translate(3px, -3px); }
+    #get-started { padding: 6rem 0; background: linear-gradient(135deg, #10283f, #153d59); color: #fff; }
+    #get-started .container { max-width: 1000px; }
+    #get-started .content { padding: clamp(1.5rem, 4vw, 3.4rem); border: 1px solid rgba(255,255,255,.13); border-radius: 26px; background: rgba(255,255,255,.07); box-shadow: 0 22px 60px rgba(0,0,0,.14); backdrop-filter: blur(10px); }
+    #get-started h3 { margin: 0 0 1rem; color: #fff; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -.035em; }
+    #get-started h3:not(:first-child) { margin-top: 2.5rem; }
+    #get-started p, #get-started li { color: rgba(255,255,255,.76); line-height: 1.8; }
+    #get-started ul { padding-left: 1.2rem; }
+    #get-started li { margin-bottom: .7rem; }
+    #projects { padding: 6rem 0; background: #f7fafb; }
+    #projects .container { max-width: 1180px; }
+    #projects .portfolio-container { --bs-gutter-x: 1.25rem; --bs-gutter-y: 1.25rem; }
+    #projects .portfolio-item { height: 300px; }
+    #projects .portfolio-content { position: relative; width: 100%; height: 300px !important; overflow: hidden; border-radius: 20px; background: var(--venta-ink); box-shadow: 0 14px 35px rgba(16,40,63,.1); }
+    #projects .portfolio-content img { display: block; width: 100%; height: 300px !important; min-height: 0; object-fit: cover; opacity: .82; transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .4s ease, filter .4s ease; }
+    #projects .portfolio-content::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,25,41,0) 25%, rgba(8,25,41,.18) 45%, rgba(8,25,41,.94) 100%); opacity: .82; transform: translateY(10px); transition: opacity .55s ease, transform .65s cubic-bezier(.2,.8,.2,1), background .55s ease; pointer-events: none; }
+    #projects.projects .portfolio-content .portfolio-info { inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 1.25rem; background: transparent; opacity: 0; text-align: center; transform: translateY(8px); transition: opacity .45s ease, transform .55s cubic-bezier(.2,.8,.2,1); }
+    #projects.projects .portfolio-content .portfolio-info h4 { margin: 0; padding: 0; color: #fff; font-size: 1.15rem; line-height: 1.35; background: transparent; }
+    #projects.projects .portfolio-content .portfolio-info p { position: static; max-width: 38ch; margin: .5rem 0 0; color: rgba(255,255,255,.86); font-size: .84rem; font-weight: 500; line-height: 1.5; opacity: 1; transform: none; transition: opacity .45s ease .08s, transform .45s ease .08s; }
+    #projects .portfolio-content:hover::after { opacity: .62; transform: translateY(0); background: linear-gradient(180deg, rgba(8,25,41,.08) 18%, rgba(8,25,41,.35) 48%, rgba(8,25,41,.98) 100%); }
+    #projects .portfolio-content:hover .portfolio-info { transform: translateY(0); }
+    #projects.projects .portfolio-content:hover .portfolio-info { opacity: 1; }
+    #projects .portfolio-content:hover .portfolio-info p { opacity: 1; transform: translateY(0); }
+    #projects .portfolio-content:hover img { opacity: 1; filter: saturate(1.12); transform: scale(1.08); }
+    body.darkmode #services, body.darkmode #projects { background: #0d1721; }
+    body.darkmode #services .service-item { border-color: rgba(255,255,255,.08); background: #162431; }
+    body.darkmode #services .service-item h3 { color: #f4fbff; }
+    body.darkmode #services .service-item p { color: #b3c1cb; }
+    body.darkmode #projects .portfolio-content { box-shadow: 0 18px 40px rgba(0,0,0,.22); }
+    @media (max-width: 640px) { .breadcrumbs { min-height: 330px; padding: 6rem 0 4rem; } #services, #projects, #get-started { padding: 4.5rem 0; } #services .service-item { padding: 1.35rem; } #projects .portfolio-item, #projects .portfolio-content { height: 260px; } #projects .portfolio-content img { height: 260px !important; } }
+    @media (prefers-reduced-motion: reduce) { #services .service-item, #services .service-item::after, #services .service-item .icon, #services .col-12 > a, #services .col-12 > a::after, #projects .portfolio-content::after, #projects .portfolio-content, #projects .portfolio-content img, #projects .portfolio-info, #projects .portfolio-info p { transition: none; } }
+  </style>
 
 
 </head>
@@ -140,8 +196,8 @@
             </div>
           </div>     
           <div class="col-12 text-center">
-            <button class="btn btn-primary py-3 px-4"><a href="contact.html" class="btn btn-primary py-3 px-4">Realizar Compra</a></button>
-        </div>
+            <a href="contact.html" class="btn py-3 px-4">Solicitar asesoría</a>
+          </div>
         </div>
 
       </div>
@@ -192,7 +248,7 @@
                             <img src="img/21f7b471-66aa-4679-9ad7-a27ac1995ce0.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Aire acondicionado</h4>
-            
+                              <p>Confort térmico eficiente para espacios residenciales y comerciales.</p>
                             </div>
                           </div>
                         </div>
@@ -202,7 +258,7 @@
                             <img src="img/kitaire.jpg" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Sistema de enfriamiento</h4>
-                             
+                              <p>Soluciones de enfriamiento diseñadas para mantener temperaturas estables.</p>
                             </div>
                           </div>
                         </div>
@@ -212,6 +268,7 @@
                             <img src="img/15d2c3dd-5390-445f-a74a-cc787b0e0509.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Venta de sistemas Inteligentes de aire acondicionado</h4>
+                              <p>Equipos inteligentes para controlar el ambiente con mayor eficiencia.</p>
                             </div>
                           </div>
                         </div>
@@ -221,7 +278,7 @@
                             <img src="img/9bef7616-c83b-4863-967f-666311cffed8.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Encendido de aire acondicionado</h4>
-                              <p class="texto-justificado"></p>
+                              <p>Configuración y puesta en marcha precisa para un rendimiento confiable.</p>
                             </div>
                           </div>
                         </div>
@@ -233,8 +290,8 @@
                           <div class="portfolio-content h-100">
                             <img src="img/sistemaespecializadorefri.jpeg" class="img-fluid" alt="">
                             <div class="portfolio-info">
-                              <h4>Sistema de refrigeracion industrial y comercial</h4>
-                             
+                              <h4>Sistema de refrigeración industrial y comercial</h4>
+                              <p>Infraestructura de refrigeración para operaciones exigentes y continuas.</p>
                             </div>
                           </div>
                         </div>
@@ -246,8 +303,8 @@
                           <div class="portfolio-content h-100">
                             <img src="img/sistemarefrigeracionoespecial.jpeg" class="img-fluid" alt="">
                             <div class="portfolio-info">
-                              <h4>Sistema especializdos1</h4>
-                             
+                              <h4>Sistema especializado 1</h4>
+                              <p>Integración de soluciones especiales adaptadas a cada proyecto.</p>
                             </div>
                           </div>
                         </div>
@@ -256,8 +313,8 @@
                           <div class="portfolio-content h-100">
                             <img src="img/d759834a-3687-4455-9108-8e86aaa34111.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
-                              <h4>Sistema especializdos2</h4>
-
+                              <h4>Sistema especializado 2</h4>
+                              <p>Diseño técnico para optimizar el desempeño de tus equipos.</p>
                             </div>
                           </div>
                         </div>
@@ -266,7 +323,8 @@
                           <div class="portfolio-content h-100">
                             <img src="img/cb4ca4ca-b6e1-4e7d-ad3c-be1e3a0a2cd5.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
-                              <h4>Sistema especializdos3</h4>
+                              <h4>Sistema especializado 3</h4>
+                              <p>Instalaciones pensadas para seguridad, control y durabilidad.</p>
                             </div>
                           </div>
                         </div>
@@ -275,7 +333,8 @@
                           <div class="portfolio-content h-100">
                             <img src="img/c3739774-0945-4fd6-9be3-94bc5ebf8c56.JPG" class="img-fluid" alt="">
                             <div class="portfolio-info">
-                              <h4>Sistema especializdo4</h4>  
+                              <h4>Sistema especializado 4</h4>  
+                              <p>Proyectos integrales con acompañamiento técnico especializado.</p>
                             </div>
                           </div>
                         </div> 
@@ -387,25 +446,26 @@
   
 
   <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+      class="bi bi-fan"></i></a>
 
   <!-- <div id="preloader"></div> -->
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsent = document.getElementById('cookie-consent');
+    const acceptCookies = document.getElementById('accept-cookies');
+    const declineCookies = document.getElementById('decline-cookies');
+    if (cookieConsent && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsent.style.display = 'none';
+    }
+    if (acceptCookies) acceptCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
+    if (declineCookies) declineCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
 </script>
   
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

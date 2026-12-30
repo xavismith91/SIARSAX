@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>SIARSA</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Aviso de Privacidad | SIARSA</title>
+  <meta content="Aviso de privacidad y tratamiento de datos personales de SIARSA." name="description">
+  <meta content="SIARSA, aviso de privacidad, datos personales" name="keywords">
 
   
   <link href="img/logo-siarsa.png" rel="icon">
@@ -30,6 +30,46 @@
 
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root { --privacy-ink: #10283f; --privacy-muted: #667789; --privacy-accent: #0d9b8a; --privacy-accent-dark: #08796f; --privacy-soft: #edf8f6; }
+    .privacy-hero { position: relative; overflow: hidden; background: linear-gradient(115deg, #10283f 0%, #153d59 60%, #0b7f78 100%); color: #fff; padding: 7rem 0 5.2rem; }
+    .privacy-hero::before { content: ""; position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(90deg, #000, transparent 78%); }
+    .privacy-hero__inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+    .privacy-hero__copy { max-width: 720px; }
+    .privacy-kicker, .privacy-eyebrow { display: inline-flex; align-items: center; gap: .55rem; color: #85ede2; font-size: .73rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .privacy-hero h1 { margin: 1rem 0 1rem; color: #fff; font-size: clamp(2.5rem, 5vw, 4.6rem); line-height: 1.02; letter-spacing: -.045em; }
+    .privacy-hero p { max-width: 570px; margin: 0; color: rgba(255,255,255,.78); font-size: 1.08rem; line-height: 1.75; }
+    .privacy-hero__badge { display: grid; flex: 0 0 150px; width: 150px; height: 150px; place-items: center; border: 1px solid rgba(255,255,255,.24); border-radius: 38px; background: rgba(255,255,255,.08); box-shadow: 0 20px 50px rgba(0,0,0,.12); color: #9ff6ec; font-size: 4rem; transform: rotate(7deg); animation: privacyFloat 6s ease-in-out infinite; }
+    @keyframes privacyFloat { 0%, 100% { transform: translateY(0) rotate(7deg); } 50% { transform: translateY(-10px) rotate(2deg); } }
+    .privacy-content { padding: 5.5rem 0 7rem; background: #f7fafb; }
+    .privacy-layout { display: grid; grid-template-columns: 250px minmax(0, 760px); justify-content: center; gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+    .privacy-nav { position: sticky; top: 110px; padding: 1.15rem; border: 1px solid rgba(16,40,63,.07); border-radius: 18px; background: rgba(255,255,255,.72); }
+    .privacy-nav__title { margin: 0 0 .85rem; color: var(--privacy-ink); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .privacy-nav a { display: flex; align-items: center; gap: .55rem; padding: .65rem .7rem; border-radius: 10px; color: var(--privacy-muted); font-size: .84rem; text-decoration: none; transition: color .25s ease, background .25s ease, transform .25s ease; }
+    .privacy-nav a:hover { background: var(--privacy-soft); color: var(--privacy-accent-dark); transform: translateX(4px); }
+    .privacy-nav i { color: var(--privacy-accent); }
+    .privacy-document { padding: clamp(1.5rem, 4vw, 3.5rem); border: 1px solid rgba(16,40,63,.07); border-radius: 26px; background: rgba(255,255,255,.94); box-shadow: 0 22px 70px rgba(16,40,63,.09); }
+    .privacy-document__brand { display: flex; align-items: center; gap: 1rem; padding-bottom: 2rem; border-bottom: 1px solid #e7eef1; }
+    .privacy-document__brand img { width: 64px; height: 64px; object-fit: contain; padding: .65rem; border-radius: 16px; background: var(--privacy-soft); }
+    .privacy-document__brand strong { display: block; color: var(--privacy-ink); font-size: 1.2rem; }
+    .privacy-document__brand span { color: #8997a2; font-size: .82rem; }
+    .privacy-copy { padding-top: 2rem; color: var(--privacy-muted); font-size: .99rem; line-height: 1.85; }
+    .privacy-copy p { margin: 0 0 1.45rem; }
+    .privacy-copy strong { color: var(--privacy-ink); font-weight: 700; }
+    .privacy-callout { display: flex; gap: 1rem; margin: 2rem 0 .5rem; padding: 1.25rem; border-left: 3px solid var(--privacy-accent); border-radius: 0 14px 14px 0; background: var(--privacy-soft); color: var(--privacy-ink); }
+    .privacy-callout i { color: var(--privacy-accent); font-size: 1.25rem; }
+    .privacy-callout p { margin: 0; font-size: .88rem; line-height: 1.6; }
+    body.darkmode .privacy-content { background: #0d1721; }
+    body.darkmode .privacy-nav, body.darkmode .privacy-document { border-color: rgba(255,255,255,.08); background: #162431; box-shadow: 0 22px 70px rgba(0,0,0,.2); }
+    body.darkmode .privacy-nav__title, body.darkmode .privacy-document__brand strong, body.darkmode .privacy-copy strong { color: #f4fbff; }
+    body.darkmode .privacy-nav a, body.darkmode .privacy-copy, body.darkmode .privacy-document__brand span { color: #b3c1cb; }
+    body.darkmode .privacy-document__brand { border-color: #2a3d4b; }
+    body.darkmode .privacy-callout { color: #eaf6fa; background: #102d35; }
+    @media (max-width: 800px) { .privacy-hero { padding-top: 6rem; } .privacy-hero__badge { flex-basis: 110px; width: 110px; height: 110px; font-size: 2.8rem; border-radius: 28px; } .privacy-layout { grid-template-columns: 1fr; } .privacy-nav { position: static; display: flex; align-items: center; gap: .35rem; overflow-x: auto; padding: .65rem; } .privacy-nav__title { display: none; } .privacy-nav a { white-space: nowrap; } }
+    @media (max-width: 560px) { .privacy-hero { padding: 5.5rem 0 4.5rem; } .privacy-hero__inner { display: block; } .privacy-hero__badge { display: none; } .privacy-hero h1 { font-size: 2.7rem; } .privacy-content { padding: 4rem 0; } .privacy-document { padding: 1.35rem; border-radius: 20px; } .privacy-document__brand { padding-bottom: 1.35rem; } .privacy-copy { padding-top: 1.35rem; font-size: .94rem; } }
+    @media (prefers-reduced-motion: reduce) { .privacy-hero__badge, .privacy-nav a { animation: none; transition: none; } }
+  </style>
 
 </head>
 
@@ -74,48 +114,39 @@
   <main id="main">
 
 
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('img/candadoteclado.jpeg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Políticas de Privacidad</h2>
-      </div>
-    </div>
-    
-    
-    <section id="project-details" class="project-details">
-      <center><img src="img/logo-siarsa.png" width="350" height="300" alt=""></center>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row justify-content-between gy-4 mt-4">
-          <div class="col-lg-12">
-            <div class="portfolio-description">
-              <br>
-              <p class="texto-justificado">
-                Es responsable de recabar sus datos personales, del uso que se le dé a los mismos y de su protección, Su información personal será utilizada para promover los 
-                servicios y productos que ha solicitado, informarle sobre cambios en los mismos y evaluar la calidad del servicio que le brindamos.
-              </p>
-              <p class="texto-justificado">
-                Para las finalidades antes mencionadas, requerimos los siguientes datos personales: <strong>Nombre, Teléfono, Correo Electrónico y Ocupación </strong>, Usted tiene derecho a acceder, rectificar, y cancelar sus datos personales, Así como al tratamiento 
-                de los mismos o revocar el consentimiento para tal fin nos haya otorgado, a través de los procedimientos que hemos implementado. Para conocer dichos procedimientos, los requisitos, los plazos, se puede poner en contacto con nuestro departamento de datos personales 
-                mediante el correo <strong>contacto@siarsa.com.mx</strong> que con gusto le atenderán.
-              </p>
-
-              <p class="texto-justificado">
-                Así mismo, le informamos que sus datos personales pueden ser transferidos y tratados dentro y fuera del país, por distintas empresas a esta empresa. En este sentido, su información puede ser compartida a distintas empresas con el fin de hacer promoción de Marketing. Para que sus datos sean transferidos.
-
-              <p class="texto-justificado">
-                Si usted desea dejar de recibir mensajes promocionales de nuestra parte, puede solicitarlo a través del teléfono: <strong> 55-7929-0992</strong> y al teléfono <strong>contacto@siarsa.com.mx</strong>
-              </p>
-
-              <p class="texto-justificado">
-                En cumplimiento de la LOPD, le informamos que sus datos podrían pasar a formar parte de SIARSA. Usted tiene derecho de acceso, rectificación, oposición y cancelación que puede ejercer
-            mediante escrito a la dirección anteriormente indicada. Por la presente autoriza expresamente a la compañía a que le remita información sobre sus servicios a la dirección de correo indicada en el formulario. 
-          La información ofrecida en esta página web es meramente orientativa y no es, en ningún caso, vinculante.
-              </p>
-
-            </div>
-          </div>
+    <section class="privacy-hero" aria-labelledby="privacy-title">
+      <div class="container privacy-hero__inner">
+        <div class="privacy-hero__copy" data-aos="fade-right">
+          <span class="privacy-kicker"><i class="bi bi-shield-check"></i> Transparencia y confianza</span>
+          <h1 id="privacy-title">Aviso de Privacidad</h1>
+          <p>Conoce cómo SIARSA recopila, utiliza y protege tus datos personales.</p>
         </div>
+        <div class="privacy-hero__badge" data-aos="zoom-in" data-aos-delay="150" aria-hidden="true"><i class="bi bi-lock"></i></div>
+      </div>
+    </section>
 
+    <section id="project-details" class="privacy-content">
+      <div class="container privacy-layout">
+        <nav class="privacy-nav" aria-label="Secciones del aviso" data-aos="fade-right">
+          <p class="privacy-nav__title">En esta página</p>
+          <a href="#datos"><i class="bi bi-person-vcard"></i> Datos personales</a>
+          <a href="#derechos"><i class="bi bi-check2-circle"></i> Tus derechos</a>
+          <a href="#contacto-privacidad"><i class="bi bi-envelope"></i> Contacto</a>
+        </nav>
+        <article class="privacy-document" data-aos="fade-up">
+          <div class="privacy-document__brand">
+            <img src="img/logo-siarsa.png" alt="Logo SIARSA">
+            <div><strong>SIARSA</strong><span>Compromiso con tu información</span></div>
+          </div>
+          <div class="privacy-copy">
+            <p id="datos">Es responsable de recabar sus datos personales, del uso que se le dé a los mismos y de su protección. Su información personal será utilizada para promover los servicios y productos que ha solicitado, informarle sobre cambios en los mismos y evaluar la calidad del servicio que le brindamos.</p>
+            <p id="derechos">Para las finalidades antes mencionadas, requerimos los siguientes datos personales: <strong>Nombre, Teléfono, Correo Electrónico y Ocupación.</strong> Usted tiene derecho a acceder, rectificar y cancelar sus datos personales, así como al tratamiento de los mismos o revocar el consentimiento que para tal fin nos haya otorgado, a través de los procedimientos que hemos implementado. Para conocer dichos procedimientos, los requisitos y los plazos, se puede poner en contacto con nuestro departamento de datos personales mediante el correo <strong>contacto@siarsa.com.mx</strong>, donde con gusto le atenderán.</p>
+            <div class="privacy-callout"><i class="bi bi-info-circle"></i><p>Tu información se trata con responsabilidad y únicamente para los fines descritos en este aviso.</p></div>
+            <p>Asimismo, le informamos que sus datos personales pueden ser transferidos y tratados dentro y fuera del país por distintas empresas. En este sentido, su información puede ser compartida con distintas empresas con el fin de hacer promoción de marketing, para que sus datos sean transferidos.</p>
+            <p>Si usted desea dejar de recibir mensajes promocionales de nuestra parte, puede solicitarlo a través del teléfono: <strong>55-7929-0992</strong> y del correo <strong>contacto@siarsa.com.mx</strong>.</p>
+            <p id="contacto-privacidad">En cumplimiento de la LOPD, le informamos que sus datos podrían pasar a formar parte de SIARSA. Usted tiene derecho de acceso, rectificación, oposición y cancelación, que puede ejercer mediante escrito a la dirección anteriormente indicada. Por la presente autoriza expresamente a la compañía a que le remita información sobre sus servicios a la dirección de correo indicada en el formulario. La información ofrecida en esta página web es meramente orientativa y no es, en ningún caso, vinculante.</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -196,7 +227,7 @@
  
 
   <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+      class="bi bi-fan"></i></a>
 
   <!-- <div id="preloader"></div> -->
 
@@ -211,19 +242,20 @@
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsent = document.getElementById('cookie-consent');
+    const acceptCookies = document.getElementById('accept-cookies');
+    const declineCookies = document.getElementById('decline-cookies');
+    if (cookieConsent && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsent.style.display = 'none';
+    }
+    if (acceptCookies) acceptCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
+    if (declineCookies) declineCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
 </script>
 
   <script src="assets/js/main.js"></script>

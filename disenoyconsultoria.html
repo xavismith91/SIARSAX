@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>SIARSA</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Diseño y Consultoría | SIARSA</title>
+  <meta content="Diseño HVAC, consultoría técnica e integración de tecnologías para proyectos industriales y comerciales con SIARSA." name="description">
+  <meta content="SIARSA, diseño HVAC, consultoría técnica, ingeniería" name="keywords">
 
   <link href="img/logo-siarsa.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -27,6 +27,50 @@
 
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root { --design-ink: #10283f; --design-muted: #667789; --design-accent: #0d9b8a; --design-accent-dark: #08796f; }
+    .breadcrumbs { position: relative; min-height: 400px; padding: 7rem 0 5rem; background-position: center; background-size: cover; }
+    .breadcrumbs::before { background: linear-gradient(115deg, rgba(8,25,41,.94), rgba(8,25,41,.55)); }
+    .breadcrumbs .container { z-index: 1; align-items: flex-start !important; }
+    .breadcrumbs h2 { margin: 0; color: #fff; font-size: clamp(2.6rem, 5vw, 4.8rem); line-height: 1.02; letter-spacing: -.05em; }
+    .breadcrumbs h2::before { content: "INGENIERÍA SIARSA"; display: block; margin-bottom: 1rem; color: #85ede2; font-size: .75rem; letter-spacing: .16em; }
+    #services { padding: 6rem 0 6.5rem; background: #f7fafb; }
+    #services .container { max-width: 1180px; }
+    #services .row { --bs-gutter-x: 1.25rem; --bs-gutter-y: 1.25rem; }
+    #services .service-item { height: 100%; min-height: 320px; padding: 1.55rem; border: 1px solid rgba(16,40,63,.07); border-radius: 22px; background: #fff; box-shadow: 0 12px 34px rgba(16,40,63,.07); transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease, border-color .45s ease; }
+    #services .service-item::after { content: ""; position: absolute; right: 0; bottom: 0; width: 110px; height: 110px; border-radius: 100% 0 22px 0; background: rgba(13,155,138,.06); transition: transform .5s ease, opacity .5s ease; }
+    #services .service-item:hover { border-color: rgba(13,155,138,.35); box-shadow: 0 24px 48px rgba(16,40,63,.14); transform: translateY(-8px); }
+    #services .service-item:hover::after { opacity: .3; transform: scale(1.7); }
+    #services .service-item .icon { display: grid; width: 56px; height: 56px; margin-bottom: 1.2rem; place-items: center; border-radius: 16px; background: #edf8f6; color: var(--design-accent); transition: transform .4s ease, background .4s ease, color .4s ease; }
+    #services .service-item:hover .icon { background: var(--design-accent); color: #fff; transform: rotate(-7deg) scale(1.08); }
+    #services .service-item .icon i { font-size: 1.55rem; }
+    #services .service-item h3, #services .service-item p, #services .service-item ul { position: relative; z-index: 1; }
+    #services .service-item h3 { margin: 0 0 1rem; color: var(--design-ink); font-size: 1.1rem; line-height: 1.4; }
+    #services .service-item p, #services .service-item li { color: var(--design-muted); font-size: .88rem; line-height: 1.65; }
+    #services .service-item ul { padding-left: 1.1rem; }
+    #services .service-item li { margin-bottom: .45rem; }
+    #projects { padding: 5.5rem 0; background: #fff; }
+    #projects .container { max-width: 1180px; }
+    #projects .portfolio-container { --bs-gutter-x: 1.25rem; --bs-gutter-y: 1.25rem; }
+    #projects .portfolio-item { height: 280px; }
+    #projects .portfolio-content { position: relative; width: 100%; height: 280px !important; overflow: hidden; border-radius: 20px; background: var(--design-ink); box-shadow: 0 14px 35px rgba(16,40,63,.1); }
+    #projects .portfolio-content img { width: 100%; height: 280px !important; object-fit: cover; opacity: .82; transition: transform .7s cubic-bezier(.2,.8,.2,1), filter .4s ease; }
+    #projects .portfolio-content::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 25%, rgba(8,25,41,.94)); transition: opacity .5s ease, background .5s ease; pointer-events: none; }
+    #projects .portfolio-info { position: absolute; z-index: 3; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 1.2rem; text-align: center; opacity: 0; transform: translateY(8px); transition: opacity .45s ease, transform .55s ease; }
+    #projects .portfolio-info h4 { margin: 0; padding: 0; background: transparent; color: #fff; font-size: 1.1rem; line-height: 1.35; }
+    #projects .portfolio-info p { position: static; margin: .45rem 0 0; color: rgba(255,255,255,.82); font-size: .82rem; line-height: 1.45; }
+    #projects .portfolio-content:hover .portfolio-info { opacity: 1; transform: translateY(0); }
+    #projects .portfolio-content:hover::after { opacity: .7; background: linear-gradient(180deg, rgba(8,25,41,.08), rgba(8,25,41,.98)); }
+    #projects .portfolio-content:hover img { transform: scale(1.08); filter: saturate(1.1); }
+    body.darkmode #services { background: #0d1721; }
+    body.darkmode #projects { background: #10202d; }
+    body.darkmode #services .service-item { border-color: rgba(255,255,255,.08); background: #162431; }
+    body.darkmode #services .service-item h3 { color: #f4fbff; }
+    body.darkmode #services .service-item p, body.darkmode #services .service-item li { color: #b3c1cb; }
+    @media (max-width: 640px) { .breadcrumbs { min-height: 330px; padding: 6rem 0 4rem; } #services, #projects { padding: 4.5rem 0; } #services .service-item { min-height: 0; padding: 1.35rem; } #projects .portfolio-item, #projects .portfolio-content { height: 250px; } #projects .portfolio-content img { height: 250px !important; } }
+    @media (prefers-reduced-motion: reduce) { #services .service-item, #services .service-item::after, #services .service-item .icon, #projects .portfolio-content, #projects .portfolio-content img, #projects .portfolio-info { transition: none; } }
+  </style>
 
 
 </head>
@@ -249,6 +293,7 @@
                             <img src="img/diseño3.png" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Diseños de excelente calidad para tus proyectos</h4>
+                              <p>Propuestas técnicas pensadas para resolver cada reto de tu operación.</p>
                             </div>
                           </div>
                         </div>
@@ -258,6 +303,7 @@
                             <img src="img/diseño1.png" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Modelos hechos a la medida</h4>
+                              <p>Diseños personalizados que se adaptan a tus espacios y objetivos.</p>
                             </div>
                           </div>
                         </div>
@@ -267,6 +313,7 @@
                             <img src="img/DISENO-HVAC-0-1.jpeg" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Diseños Hechos en CAD</h4>
+                              <p>Planos precisos para visualizar, coordinar y ejecutar el proyecto.</p>
                             </div>
                           </div>
                         </div>
@@ -276,7 +323,7 @@
                             <img src="img/planimetria.jpeg" class="img-fluid" alt="">
                             <div class="portfolio-info">
                               <h4>Diseños</h4>
-                              <p class="texto-justificado"></p>                         
+                              <p>Documentación visual clara para una instalación eficiente.</p>
                             </div>
                           </div>
                         </div>
@@ -386,25 +433,26 @@
   
 
   <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+      class="bi bi-fan"></i></a>
 
   <!-- <div id="preloader"></div> -->
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsent = document.getElementById('cookie-consent');
+    const acceptCookies = document.getElementById('accept-cookies');
+    const declineCookies = document.getElementById('decline-cookies');
+    if (cookieConsent && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsent.style.display = 'none';
+    }
+    if (acceptCookies) acceptCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
+    if (declineCookies) declineCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
 </script>
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

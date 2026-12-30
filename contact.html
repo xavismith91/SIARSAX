@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>SIARSA</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Contacto | SIARSA</title>
+  <meta content="Solicita asesoría, instalación o mantenimiento de sistemas HVAC con SIARSA." name="description">
+  <meta content="SIARSA, contacto, HVAC, aire acondicionado, mantenimiento" name="keywords">
 
   <link href="img/logo-siarsa.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -29,6 +29,68 @@
   <link href="assets/vendor/php-email-form" rel="stylesheet">
 
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root { --contact-ink: #10283f; --contact-muted: #667789; --contact-accent: #0d9b8a; --contact-accent-dark: #08796f; --contact-soft: #edf8f6; }
+    .contact-hero { position: relative; overflow: hidden; background: linear-gradient(115deg, #10283f 0%, #153d59 60%, #0b7f78 100%); color: #fff; padding: 7.5rem 0 5.75rem; }
+    .contact-hero::before { content: ""; position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(90deg, #000, transparent 75%); }
+    .contact-hero__inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+    .contact-hero__copy { max-width: 710px; }
+    .contact-kicker, .section-eyebrow { display: inline-flex; align-items: center; gap: .55rem; color: var(--contact-accent); font-size: .73rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .contact-kicker { color: #85ede2; }
+    .contact-hero h1 { max-width: 700px; margin: 1rem 0 1.2rem; color: #fff; font-size: clamp(2.5rem, 5vw, 4.7rem); line-height: 1.02; letter-spacing: -.045em; }
+    .contact-hero p { max-width: 575px; margin: 0; color: rgba(255,255,255,.78); font-size: 1.1rem; line-height: 1.75; }
+    .contact-hero__trust { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 2rem; color: rgba(255,255,255,.9); font-size: .9rem; }
+    .contact-hero__trust i { color: #85ede2; margin-right: .35rem; }
+    .contact-hero__shape { position: relative; display: grid; flex: 0 0 250px; width: 250px; height: 250px; place-items: center; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; box-shadow: 0 0 0 28px rgba(255,255,255,.035), 0 0 0 56px rgba(255,255,255,.025); animation: contactFloat 6s ease-in-out infinite; }
+    .contact-hero__shape > i { position: relative; z-index: 1; color: #9ff6ec; font-size: 5rem; filter: drop-shadow(0 0 20px rgba(133,237,226,.55)); }
+    .contact-hero__orb { position: absolute; border-radius: 50%; background: #7de9dc; opacity: .9; filter: blur(1px); }
+    .contact-hero__orb--one { width: 11px; height: 11px; top: 22px; right: 40px; }
+    .contact-hero__orb--two { width: 7px; height: 7px; bottom: 35px; left: 28px; background: #fff; }
+    @keyframes contactFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-12px) rotate(3deg); } }
+    .contact-modern { position: relative; padding: 6rem 0 7rem; background: #f7fafb; }
+    .contact-grid { display: grid; grid-template-columns: minmax(280px, .72fr) minmax(500px, 1.28fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+    .contact-aside { padding-top: 1.5rem; }
+    .contact-aside h2, .form-heading h2 { color: var(--contact-ink); font-size: clamp(1.8rem, 3vw, 2.7rem); line-height: 1.08; letter-spacing: -.04em; margin: .75rem 0 1rem; }
+    .contact-aside > p { color: var(--contact-muted); line-height: 1.75; max-width: 330px; }
+    .contact-details { display: grid; gap: .85rem; margin-top: 2.2rem; }
+    .contact-detail { display: flex; align-items: center; gap: .9rem; color: var(--contact-ink); text-decoration: none; transition: transform .3s ease, color .3s ease; }
+    .contact-detail:hover { color: var(--contact-accent-dark); transform: translateX(6px); }
+    .contact-detail__icon { display: grid; width: 45px; height: 45px; flex: 0 0 45px; place-items: center; border: 1px solid #d6efeb; border-radius: 14px; background: var(--contact-soft); color: var(--contact-accent); font-size: 1.15rem; }
+    .contact-detail small, .contact-detail strong { display: block; }
+    .contact-detail small { margin-bottom: .2rem; color: #91a0ac; font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; }
+    .contact-detail strong { font-size: .93rem; font-weight: 700; }
+    .contact-aside__footer { display: flex; align-items: center; gap: .7rem; margin-top: 3rem; color: #91a0ac; font-size: .8rem; }
+    .contact-aside__footer a { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--contact-ink); color: #fff; text-decoration: none; transition: transform .3s ease, background .3s ease; }
+    .contact-aside__footer a:hover { background: var(--contact-accent); transform: translateY(-3px); }
+    .contact-form-card { padding: clamp(1.5rem, 4vw, 3.25rem); border: 1px solid rgba(16,40,63,.07); border-radius: 26px; background: rgba(255,255,255,.92); box-shadow: 0 22px 70px rgba(16,40,63,.1); }
+    .form-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+    .form-heading h2 { margin-bottom: 0; font-size: clamp(1.7rem, 3vw, 2.25rem); }
+    .form-step { color: var(--contact-accent); font-size: .85rem; font-weight: 800; letter-spacing: .1em; }
+    .form-step small { color: #a5b1bb; font-size: .7rem; font-weight: 500; }
+    .contact-form { display: grid; gap: 1rem; }
+    .contact-form__row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .contact-form .form-control, .contact-form .form-select { min-height: 58px; border: 1px solid #e1e9ed; border-radius: 13px; background: #fbfdfe; color: var(--contact-ink); box-shadow: none; transition: border-color .25s ease, box-shadow .25s ease, background .25s ease; }
+    .contact-form textarea.form-control { min-height: 132px; resize: vertical; }
+    .contact-form .form-control:focus, .contact-form .form-select:focus { border-color: var(--contact-accent); background: #fff; box-shadow: 0 0 0 4px rgba(13,155,138,.12); }
+    .contact-form .form-floating > label { color: #8795a0; }
+    .form-submit { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.25rem; margin-top: .5rem; }
+    .contact-submit { display: inline-flex; align-items: center; gap: .85rem; padding: .9rem 1.35rem; border: 0; border-radius: 12px; background: var(--contact-accent); color: #fff; font-weight: 700; transition: transform .3s ease, background .3s ease, box-shadow .3s ease; }
+    .contact-submit:hover { background: var(--contact-accent-dark); color: #fff; transform: translateY(-3px); box-shadow: 0 12px 22px rgba(13,155,138,.24); }
+    .contact-submit i { transition: transform .3s ease; }
+    .contact-submit:hover i { transform: translate(3px, -3px); }
+    .form-submit small { color: #8997a2; font-size: .76rem; }
+    .form-submit small a { color: var(--contact-accent-dark); font-weight: 700; }
+    body.darkmode .contact-modern { background: #0d1721; }
+    body.darkmode .contact-aside h2, body.darkmode .form-heading h2 { color: #f4fbff; }
+    body.darkmode .contact-aside > p, body.darkmode .contact-detail, body.darkmode .form-submit small { color: #b3c1cb; }
+    body.darkmode .contact-form-card { border-color: rgba(255,255,255,.08); background: #162431; box-shadow: 0 22px 70px rgba(0,0,0,.2); }
+    body.darkmode .contact-form .form-control, body.darkmode .contact-form .form-select { border-color: #2a3d4b; background: #10202d; color: #eaf6fa; }
+    body.darkmode .contact-form .form-control:focus, body.darkmode .contact-form .form-select:focus { background: #132633; }
+    @media (max-width: 991px) { .contact-hero { padding-top: 6rem; } .contact-hero__shape { flex-basis: 180px; width: 180px; height: 180px; } .contact-hero__shape > i { font-size: 3.5rem; } .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; } .contact-aside { padding-top: 0; } .contact-aside > p { max-width: 560px; } .contact-details { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 640px) { .contact-hero { padding: 5.5rem 0 4.5rem; } .contact-hero__inner { display: block; } .contact-hero__shape { display: none; } .contact-hero h1 { font-size: 2.65rem; } .contact-hero__trust { display: grid; gap: .6rem; } .contact-modern { padding: 4.5rem 0; } .contact-details, .contact-form__row { grid-template-columns: 1fr; } .contact-form-card { padding: 1.35rem; border-radius: 20px; } .form-heading { margin-bottom: 1.25rem; } }
+    @media (prefers-reduced-motion: reduce) { .contact-hero__shape { animation: none; } .contact-detail, .contact-submit, .contact-submit i, .contact-aside__footer a { transition: none; } }
+  </style>
 
 </head>
 
@@ -77,86 +139,77 @@
   <main id="main">
 
    
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/services.jpg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Contacto</h2>
-        
-
-      </div>
-    </div>
-
-
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        </div>
-        <div class="row gy-4 mt-1">         
-          <div class="col-lg-12">
-            <p class="texto-justificado"><h1 class="text-center">Deja tus datos y nuestro equipo se pondrá en contacto</h2></p>
-              <div class="container-fluid py-5">
-                  <form action="forms/contact.php" method="POST" role="form">
-                  <div class="row justify-content-center">
-                      <div class="col-lg-7">
-                          <div class="bg-light rounded p-4 p-sm-5 wow fadeInUp" data-wow-delay="0.1s">
-                              <div class="row g-3">
-                                  <div class="col-sm-6">
-                                      <div class="form-floating">
-                                          <input type="text" class="form-control border-0" name="nombre"  placeholder="nombre" required>
-                                          <label for="gname">Nombre</label>
-                                      </div>
-                                  </div>
-                                  <div class="col-sm-6">
-                                      <div class="form-floating">
-                                          <input type="email" class="form-control border-0" name="correo"   placeholder="correo" required>
-                                          <label for="gmail">Correo</label>
-                                      </div>
-                                  </div>
-                                  <div class="col-sm-6">
-                                      <div class="form-floating">
-                                          <input type="text" class="form-control border-0" name="telefono"  placeholder="telefono" required>
-                                          <label for="gname">Teléfono (10 digitos)</label>
-                                      </div>
-                                  </div>
-                                  <div class="col-sm-6">
-                                      <div class="form-floating">
-                                          <input type="text" class="form-control border-0" name="servicio"  placeholder="servicio" required>
-                                          <label for="gname">Tipo de Servicio</label>
-                                      </div>
-                                  </div>                            
-                                  <select class="dropdown col-sm-6" name="marca" id="marca" name="marca">
-                                      <option value="Mirage">Mirage</option>
-                                      <option value="Trane">Trane</option>
-                                      <option value="Daikin">Daikin</option>
-                                      <option value="York4">York</option>
-                                      <option value="Honeywell">Honeywell</option>
-                                      <option value="Otro">Otro</option>
-                                  </select>
-                                  <select class="dropdown col-sm-6" name="equipo" id="equipo" name="equipo">
-                                    <option value="MiniSplit">MiniSplit</option>
-                                    <option value="Chillers">Chillers</option>
-                                    <option value="Daikin Divididos">Daikin Divididos</option>
-                                    <option value="York Paquetes">York Paquetes</option>
-                                    <option value="Evaporadores">Evaporadores</option>
-                                    <option value="Otro">Otro</option>
-                                </select>
-                                  <br>
-                                  <div class="col-12">
-                                      <div class="form-floating">
-                                          <textarea class="form-control border-0" name="message" placeholder="Deje un mensaje aqui"  style="height: 100px"></textarea>
-                                          <label for="message">Mensaje</label>
-                                      </div>
-                                  </div>
-                                  <div class="col-12 text-center">
-                                      <button class="btn btn-primary py-3 px-4" type="submit">Enviar</button>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-                  </form>
-                  <br>
-                  <p class="texto-justificado text-center" ><a href="politica-privacidad.html">Consulta Nuestros Términos y Condiciones</a> </h3></p> 
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="container contact-hero__inner">
+        <div class="contact-hero__copy" data-aos="fade-right">
+          <span class="contact-kicker"><i class="bi bi-chat-dots"></i> Hablemos de tu proyecto</span>
+          <h1 id="contact-title">Soluciones térmicas que empiezan con una conversación.</h1>
+          <p>Cuéntanos qué necesitas y un especialista de SIARSA te contactará para orientarte con claridad y rapidez.</p>
+          <div class="contact-hero__trust">
+            <span><i class="bi bi-check2-circle"></i> Atención personalizada</span>
+            <span><i class="bi bi-check2-circle"></i> Respuesta oportuna</span>
           </div>
+        </div>
+        <div class="contact-hero__shape" data-aos="zoom-in" data-aos-delay="150" aria-hidden="true">
+          <span class="contact-hero__orb contact-hero__orb--one"></span>
+          <span class="contact-hero__orb contact-hero__orb--two"></span>
+          <i class="bi bi-wind"></i>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact contact-modern">
+      <div class="container">
+        <div class="contact-grid">
+          <aside class="contact-aside" data-aos="fade-up">
+            <span class="section-eyebrow">Contacto directo</span>
+            <h2>Estamos listos para ayudarte.</h2>
+            <p>Recibe una recomendación adaptada a tus espacios, necesidades y presupuesto.</p>
+            <div class="contact-details">
+              <a href="tel:+525579290992" class="contact-detail">
+                <span class="contact-detail__icon"><i class="bi bi-telephone"></i></span>
+                <span><small>Llámanos</small><strong>55 7929 0992</strong></span>
+              </a>
+              <a href="mailto:mario.r@siarsa.com.mx" class="contact-detail">
+                <span class="contact-detail__icon"><i class="bi bi-envelope"></i></span>
+                <span><small>Escríbenos</small><strong>mario.r@siarsa.com.mx</strong></span>
+              </a>
+              <div class="contact-detail">
+                <span class="contact-detail__icon"><i class="bi bi-clock"></i></span>
+                <span><small>Horario de atención</small><strong>Lun–Vie · 7:00–17:00</strong></span>
+              </div>
+            </div>
+            <div class="contact-aside__footer">
+              <span>También puedes escribirnos por</span>
+              <a href="https://api.whatsapp.com/send?phone=5579290992" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+              <a href="https://www.linkedin.com/company/siarsa/about/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </aside>
+
+          <div class="contact-form-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="form-heading">
+              <div><span class="section-eyebrow">Cuéntanos</span><h2>Solicita una asesoría</h2></div>
+              <span class="form-step">01 <small>/ 01</small></span>
+            </div>
+            <form action="forms/contact.php" method="POST" role="form" class="contact-form">
+              <div class="contact-form__row">
+                <div class="form-floating"><input type="text" class="form-control" id="nombre" name="nombre" placeholder="Nombre" autocomplete="name" required><label for="nombre">Nombre completo</label></div>
+                <div class="form-floating"><input type="email" class="form-control" id="correo" name="correo" placeholder="Correo" autocomplete="email" required><label for="correo">Correo electrónico</label></div>
+              </div>
+              <div class="contact-form__row">
+                <div class="form-floating"><input type="tel" class="form-control" id="telefono" name="telefono" placeholder="Teléfono" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" required><label for="telefono">Teléfono · 10 dígitos</label></div>
+                <div class="form-floating"><input type="text" class="form-control" id="servicio" name="servicio" placeholder="Servicio" required><label for="servicio">¿Qué servicio necesitas?</label></div>
+              </div>
+              <div class="contact-form__row">
+                <div class="form-floating"><select class="form-select" id="marca" name="marca" aria-label="Marca"><option value="Mirage">Mirage</option><option value="Trane">Trane</option><option value="Daikin">Daikin</option><option value="York">York</option><option value="Honeywell">Honeywell</option><option value="Otro">Otro</option></select><label for="marca">Marca</label></div>
+                <div class="form-floating"><select class="form-select" id="equipo" name="equipo" aria-label="Equipo"><option value="MiniSplit">MiniSplit</option><option value="Chillers">Chillers</option><option value="Daikin Divididos">Daikin Divididos</option><option value="York Paquetes">York Paquetes</option><option value="Evaporadores">Evaporadores</option><option value="Otro">Otro</option></select><label for="equipo">Tipo de equipo</label></div>
+              </div>
+              <div class="form-floating"><textarea class="form-control" id="message" name="message" placeholder="Mensaje" required></textarea><label for="message">Cuéntanos brevemente sobre tu proyecto</label></div>
+              <div class="form-submit"><button class="btn contact-submit" type="submit">Enviar solicitud <i class="bi bi-arrow-up-right"></i></button><small>Al enviar aceptas nuestro <a href="politica-privacidad.html">Aviso de Privacidad</a>.</small></div>
+            </form>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -236,25 +289,26 @@
 
 
   <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+      class="bi bi-fan"></i></a>
 
   <!-- <div id="preloader"></div> -->
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsent = document.getElementById('cookie-consent');
+    const acceptCookies = document.getElementById('accept-cookies');
+    const declineCookies = document.getElementById('decline-cookies');
+    if (cookieConsent && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsent.style.display = 'none';
+    }
+    if (acceptCookies) acceptCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
+    if (declineCookies) declineCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
 </script>  
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

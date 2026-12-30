@@ -176,8 +176,35 @@ section {
   line-height: 0;
 }
 
+.scroll-top .bi-fan {
+  display: inline-block;
+  transform-origin: center;
+  animation: scrollFanSpin 1.35s linear infinite;
+  animation-play-state: paused;
+}
+
+.scroll-top.active .bi-fan {
+  animation-play-state: running;
+}
+
+.scroll-top:hover .bi-fan {
+  animation-duration: .7s;
+}
+
+@keyframes scrollFanSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-top .bi-fan,
+  .scroll-top.active .bi-fan {
+    animation: none;
+  }
+}
+
 .scroll-top:hover {
-  background: #ffc732;
+  background: #35BBEE;
   color: #fff;
 }
 
@@ -2991,6 +3018,32 @@ h1 {
   body.darkmode .section-bg {
     background: var(--header-dark) !important;
     color: var(--text-dark) !important;
+  }
+
+  /* Dropdown del menú en modo oscuro */
+  body.darkmode .navbar .dropdown ul,
+  body.darkmode .navbar .dropdown .dropdown ul {
+    background: #162431 !important;
+    border: 1px solid rgba(133, 237, 226, .18);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .28);
+  }
+
+  body.darkmode .navbar .dropdown ul a,
+  body.darkmode .navbar .dropdown ul a:focus {
+    color: #dcecf0 !important;
+    transition: color .25s ease, background-color .25s ease, padding-left .25s ease;
+  }
+
+  body.darkmode .navbar .dropdown ul a:hover,
+  body.darkmode .navbar .dropdown ul .active:hover,
+  body.darkmode .navbar .dropdown ul li:hover > a {
+    background: rgba(13, 155, 138, .18) !important;
+    color: #85ede2 !important;
+    padding-left: 24px;
+  }
+
+  body.darkmode .navbar .dropdown-indicator {
+    color: #85ede2 !important;
   }
   body.darkmode .post-title,
   body.darkmode h1, 

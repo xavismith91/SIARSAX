@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>SIARSA</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Nosotros | SIARSA</title>
+  <meta content="Conoce la experiencia, misión, visión y valores de SIARSA en soluciones HVAC y refrigeración." name="description">
+  <meta content="SIARSA, nosotros, HVAC, refrigeración, climatización" name="keywords">
 
   
   <link href="img/logo-siarsa.png" rel="icon">
@@ -30,8 +30,75 @@
 
 
   <link href="assets/css/main.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-KyZXEAg3QhqLMpG8r+Knujsl5+z0I5t9z6pkFJzE1mis9R4XLu5EK6rF0q5GwUfjAk6H4MhJ8Mqq9pNuWZwARA=="
-  crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root { --about-ink: #10283f; --about-muted: #667789; --about-accent: #0d9b8a; --about-accent-dark: #08796f; --about-soft: #edf8f6; }
+    .about-hero { position: relative; overflow: hidden; padding: 7.5rem 0 5.75rem; background: linear-gradient(115deg, #10283f 0%, #153d59 60%, #0b7f78 100%); color: #fff; }
+    .about-hero::before { content: ""; position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(90deg, #000, transparent 78%); }
+    .about-hero__inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+    .about-hero__copy { max-width: 720px; }
+    .about-kicker, .about-eyebrow { display: inline-flex; align-items: center; gap: .55rem; color: #85ede2; font-size: .73rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .about-hero h1 { margin: 1rem 0 1.15rem; color: #fff; font-size: clamp(2.5rem, 5vw, 4.7rem); line-height: 1.02; letter-spacing: -.045em; }
+    .about-hero p { max-width: 585px; margin: 0; color: rgba(255,255,255,.78); font-size: 1.08rem; line-height: 1.75; }
+    .about-hero__visual { position: relative; flex: 0 0 310px; height: 220px; border: 1px solid rgba(255,255,255,.22); border-radius: 28px; background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.02)), url('img/hvacwallpaper.jpg') center/cover; box-shadow: 0 25px 65px rgba(0,0,0,.18); transform: rotate(3deg); animation: aboutFloat 6s ease-in-out infinite; }
+    .about-hero__visual::after { content: "25+ años de experiencia"; position: absolute; right: -18px; bottom: -18px; padding: .9rem 1rem; border: 1px solid rgba(255,255,255,.18); border-radius: 13px; background: #0d9b8a; color: #fff; font-size: .78rem; font-weight: 800; }
+    @keyframes aboutFloat { 0%, 100% { transform: translateY(0) rotate(3deg); } 50% { transform: translateY(-10px) rotate(0); } }
+    .about { padding: 6rem 0 3rem; background: #f7fafb; }
+    .about .row { align-items: stretch; gap: 0; }
+    .about .about-img { position: relative; top: auto; right: auto; width: 50%; min-height: 430px; border-radius: 26px 0 0 26px; background-position: center; background-size: cover; box-shadow: 0 20px 50px rgba(16,40,63,.12); }
+    .about .col-lg-7:last-child { display: flex; align-items: center; width: 50%; padding: 2rem; border-radius: 0 26px 26px 0; background: #fff; box-shadow: 0 20px 50px rgba(16,40,63,.1); }
+    .about .our-story { width: 100%; padding: 0; background: transparent; }
+    .about .our-story h3, .alt-services h3 { color: var(--about-ink); font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.04em; }
+    .about .our-story h3::before, .alt-services h3::before { content: "ALCANCE"; display: block; margin-bottom: .75rem; color: var(--about-accent); font-size: .7rem; letter-spacing: .14em; }
+    .about .our-story p, .alt-services p { color: var(--about-muted); line-height: 1.8; }
+    .alt-services { padding: 4rem 0 6rem; background: #f7fafb; }
+    .alt-services .row { align-items: stretch; }
+    .alt-services .img-bg { min-height: 500px; border-radius: 26px; background-position: center; background-size: cover; box-shadow: 0 20px 50px rgba(16,40,63,.12); }
+    .alt-services .col-lg-5 { padding: 2.25rem; border: 1px solid rgba(16,40,63,.07); border-radius: 26px; background: #fff; box-shadow: 0 20px 50px rgba(16,40,63,.08); }
+    .alt-services h3 { margin-bottom: 1rem; }
+    .alt-services h3::before { content: "NUESTRA IDENTIDAD"; }
+    .alt-services .icon-box { margin-top: 1.5rem; padding: 1rem 0; border-top: 1px solid #e5eef0; }
+    .alt-services .icon-box i { color: var(--about-accent); font-size: 1.7rem; }
+    .alt-services .icon-box h4 { margin: 0 0 .4rem; }
+    .alt-services .icon-box h4 a { color: var(--about-ink); font-size: 1.15rem; text-decoration: none; }
+    .about > .container, .alt-services > .container { max-width: 1120px; }
+    main > section.container { max-width: 1120px; padding: 2rem 1rem 5rem; }
+    main > section.container > center:first-child img { width: 100%; max-height: 230px; object-fit: cover; border-radius: 22px; box-shadow: 0 18px 45px rgba(16,40,63,.1); }
+    .title { margin: 2rem 0; color: var(--about-ink); font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.04em; }
+    .project-types { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; width: 100%; }
+    .project-types .type { position: relative; width: 100% !important; min-width: 0; min-height: 320px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 22px; background: var(--about-ink); box-shadow: 0 18px 35px rgba(16,40,63,.12); transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease; }
+    .project-types .type::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(5,20,33,.82) 100%); opacity: .85; transition: opacity .45s ease; pointer-events: none; }
+    .project-types .type:hover { transform: translateY(-10px) scale(1.015); box-shadow: 0 28px 55px rgba(16,40,63,.22); }
+    .project-types .type:hover::after { opacity: .62; }
+    .project-types .type img { display: block; width: 100%; height: 100%; min-height: 320px; object-fit: cover; opacity: .9; transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .45s ease, filter .45s ease; }
+    .project-types .type:hover img { opacity: 1; filter: saturate(1.12); transform: scale(1.1); }
+    .type-text { position: absolute; z-index: 1; left: 1.25rem; bottom: 1.1rem; margin: 0; color: #fff; font-size: 1.25rem; font-weight: 800; letter-spacing: .01em; transition: transform .45s ease; }
+    .type-text i { color: #9ff6ec; }
+    .project-types .type:hover .type-text { transform: translateY(-5px); }
+    main > h1.text-center { margin: 1rem auto 2rem; color: var(--about-ink); font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.04em; }
+    .container-xxl.py-5 { padding-top: 0 !important; padding-bottom: 5rem !important; background: #f7fafb; }
+    .container-xxl .row { gap: 1rem 0; }
+    .container-xxl .col-lg-6 { padding: 1.5rem; border: 1px solid rgba(16,40,63,.07); border-radius: 18px; background: #fff; transition: transform .3s ease, box-shadow .3s ease; }
+    .container-xxl .col-lg-6:hover { transform: translateY(-5px); box-shadow: 0 18px 35px rgba(16,40,63,.09); }
+    .container-xxl h1 { margin-bottom: .5rem !important; color: var(--about-ink); font-size: 1.25rem; }
+    .container-xxl p { margin-bottom: 0 !important; color: var(--about-muted); line-height: 1.7; }
+    #recent-blog-posts { padding: 5rem 0 6rem; background: #fff; }
+    #recent-blog-posts h1 { color: var(--about-ink); font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.04em; }
+    #recent-blog-posts .slider { overflow: hidden; padding: 1rem 0; }
+    #recent-blog-posts .slide { display: flex; align-items: center; justify-content: center; min-width: 145px; height: 80px; padding: .8rem; border: 1px solid #e7eef1; border-radius: 14px; background: #fff; transition: transform .3s ease, box-shadow .3s ease; }
+    #recent-blog-posts .slide:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(16,40,63,.1); }
+    #recent-blog-posts .slide img { max-width: 100%; max-height: 56px; object-fit: contain; }
+    #recent-blog-posts > .container > center { display: block; margin-top: 3rem; }
+    #recent-blog-posts iframe { width: 100%; max-width: 100%; height: 420px; border-radius: 22px; box-shadow: 0 18px 45px rgba(16,40,63,.12); }
+    body.darkmode .about, body.darkmode .alt-services, body.darkmode .container-xxl.py-5 { background: #0d1721; }
+    body.darkmode .about .col-lg-7:last-child, body.darkmode .alt-services .col-lg-5, body.darkmode .container-xxl .col-lg-6 { border-color: rgba(255,255,255,.08); background: #162431; }
+    body.darkmode .about .our-story h3, body.darkmode .alt-services h3, body.darkmode .alt-services .icon-box h4 a, body.darkmode .container-xxl h1, body.darkmode main > h1.text-center, body.darkmode .title, body.darkmode #recent-blog-posts h1 { color: #f4fbff; }
+    body.darkmode .about .our-story p, body.darkmode .alt-services p, body.darkmode .container-xxl p { color: #b3c1cb; }
+    body.darkmode #recent-blog-posts { background: #10202d; }
+    body.darkmode #recent-blog-posts .slide { border-color: #2a3d4b; background: #162431; }
+    @media (max-width: 991px) { .about-hero__visual { flex-basis: 230px; height: 180px; } .about .about-img { position: relative; width: 100%; min-height: 330px; border-radius: 22px 22px 0 0; } .about .col-lg-7:last-child { width: 100%; border-radius: 0 0 22px 22px; } .alt-services .img-bg { min-height: 330px; } }
+    @media (max-width: 640px) { .about-hero { padding: 5.5rem 0 4.5rem; } .about-hero__inner { display: block; } .about-hero__visual { display: none; } .about-hero h1 { font-size: 2.7rem; } .about { padding-top: 4rem; } .about .col-lg-7:last-child, .alt-services .col-lg-5 { padding: 1.4rem; } .alt-services { padding: 2rem 0 4rem; } .project-types { grid-template-columns: 1fr; gap: 1.1rem; } .project-types .type, .project-types .type img { min-height: 250px; } main > section.container { padding-bottom: 3rem; } #recent-blog-posts { padding: 4rem 0; } #recent-blog-posts iframe { height: 300px; } }
+    @media (prefers-reduced-motion: reduce) { .about-hero__visual, .project-types .type, .project-types .type img, .container-xxl .col-lg-6, #recent-blog-posts .slide { animation: none; transition: none; } }
+  </style>
 
 </head>
 
@@ -77,12 +144,16 @@
   <main id="main">
 
    
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('img/hvacwallpaper.jpg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Nosotros</h2>
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="container about-hero__inner">
+        <div class="about-hero__copy" data-aos="fade-right">
+          <span class="about-kicker"><i class="bi bi-stars"></i> Conoce SIARSA</span>
+          <h1 id="about-title">Experiencia que transforma cada espacio.</h1>
+          <p>Diseñamos, construimos y mantenemos soluciones de climatización y refrigeración con una visión técnica, humana y sostenible.</p>
         </div>
-    </div>
+        <div class="about-hero__visual" data-aos="zoom-in" data-aos-delay="150" aria-hidden="true"></div>
+      </div>
+    </section>
 
     
     <section id="about" class="about">
@@ -164,7 +235,7 @@
               <p class="type-text"><i class="bi bi-shop-window">&nbsp;</i>Comercial</p>
           </div>
           <div class="type">
-              <img src="img/240-640w.webp" alt="hogar"">
+              <img src="img/240-640w.webp" alt="Hogar">
               <p class="type-text"><i class="bi bi-house">&nbsp;</i>Hogar</p>
           </div>
       </div>
@@ -267,7 +338,7 @@
 
 
   <section id="recent-blog-posts" class="recent-blog-posts">
-    <div class="container" data-aos="fade-up"">
+    <div class="container" data-aos="fade-up">
     <h1 class="text-center">Nuestros Clientes</h1>
    <br>
    <br>
@@ -485,25 +556,26 @@
 
 
   <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+      class="bi bi-fan"></i></a>
 
   <!-- <div id="preloader"></div> -->
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsent = document.getElementById('cookie-consent');
+    const acceptCookies = document.getElementById('accept-cookies');
+    const declineCookies = document.getElementById('decline-cookies');
+    if (cookieConsent && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsent.style.display = 'none';
+    }
+    if (acceptCookies) acceptCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
+    if (declineCookies) declineCookies.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsent) cookieConsent.style.display = 'none';
+    });
 </script>
  
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -516,19 +588,20 @@
 
   <script>
     // Verificar si el usuario ya ha aceptado o denegado las cookies
-    if (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined') {
-           document.getElementById('cookie-consent').style.display = 'none';
-       }
-
-       document.getElementById('accept-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'accepted');
-           document.getElementById('cookie-consent').style.display = 'none';
-       });
-
-       document.getElementById('decline-cookies').addEventListener('click', function() {
-           localStorage.setItem('cookieConsent', 'declined');
-           window.location.href = 'https://www.google.com';
-       });
+    const cookieConsentSecondary = document.getElementById('cookie-consent');
+    const acceptCookiesSecondary = document.getElementById('accept-cookies');
+    const declineCookiesSecondary = document.getElementById('decline-cookies');
+    if (cookieConsentSecondary && (localStorage.getItem('cookieConsent') === 'accepted' || localStorage.getItem('cookieConsent') === 'declined')) {
+      cookieConsentSecondary.style.display = 'none';
+    }
+    if (acceptCookiesSecondary) acceptCookiesSecondary.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      if (cookieConsentSecondary) cookieConsentSecondary.style.display = 'none';
+    });
+    if (declineCookiesSecondary) declineCookiesSecondary.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      if (cookieConsentSecondary) cookieConsentSecondary.style.display = 'none';
+    });
 </script>
  
   <script src="assets/js/main.js"></script>
